@@ -18,8 +18,12 @@ prompt itself, copyable.
 
 **The memory contract** — *"This repository is your memory. Anything
 not written here did not happen."* This comes first because it's the
-one rule everything else hangs on. A stateless agent that doesn't
-internalize this will chat beautifully and remember nothing.
+one rule everything else hangs on — and the prompt is careful about
+who it binds: the contract is strict for the agent (write everything
+down) and deliberately loss-tolerant for you (capture what earns it;
+importance reveals itself by recurrence). A stateless agent that
+doesn't internalize the rule will chat beautifully and remember
+nothing — but you shouldn't have to be perfect for it to work.
 
 **Phase 0 — The interview.** The agent asks about your projects,
 authority boundaries, rituals, memory preferences, and what to name

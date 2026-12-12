@@ -70,3 +70,13 @@ important the conversation was. This single rule is what turns a chat
 window into a continuity layer, and it's why the whole system is just
 files: the memory is legible, diffable, versioned, and owned by the
 person, not the model provider.
+
+But read that rule from the human's side and it can curdle into fear:
+*I have to capture everything or I lose it.* That's not the deal. The
+contract is **asymmetric by design** — strict for the agent, which
+must write everything down, and deliberately loss-tolerant for the
+steward, who is not required to capture everything. The balancing
+principle: **if it's important it comes back again; if it doesn't
+come back, it wasn't important.** You don't need perfect capture to
+get real memory — the system is built to forgive the gaps and surface
+what recurs.
