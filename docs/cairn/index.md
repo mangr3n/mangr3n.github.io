@@ -37,6 +37,9 @@ for anyone to pick up and build their own.
   constitution, annotated section by section.
 - [Exposure & privacy](/cairn/privacy) — who actually holds your data:
   the custody spectrum from local-only files to cloud agents.
+- [What a repo is](/cairn/repo) — folder vs. git repository: the
+  tradeoffs in complexity and affordance, and the problems each can
+  hand you.
 - [The glossary](/cairn/glossary) — every term on these pages,
   in plain language.
 
