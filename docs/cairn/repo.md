@@ -85,5 +85,8 @@ itself. And history gives the agent something crucial: a vector for
 informing you. "What changed since last time," "what's stalled," "what
 needs a decision" — those aren't questions the system exists to
 answer, they're how the agent briefs the human and keeps the thread
-alive between sessions. The agent carries the complexity; the human
-carries the judgment about when the trade is worth it.
+alive between sessions. And asking "what has changed" is where
+reflexive improvement lives: each session can see what the last one
+left behind and leave the system smarter than it found it — the
+ratchet turning on durable history. The agent carries the complexity;
+the human carries the judgment about when the trade is worth it.
