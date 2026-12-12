@@ -35,6 +35,8 @@ for anyone to pick up and build their own.
 - [The inception prompt](/cairn/inception) — the first stone:
   copyable prompt that interviews you and writes your own
   constitution, annotated section by section.
+- [Exposure & privacy](/cairn/privacy) — who actually holds your data:
+  the custody spectrum from local-only files to cloud agents.
 - [The glossary](/cairn/glossary) — every term on these pages,
   in plain language.
 

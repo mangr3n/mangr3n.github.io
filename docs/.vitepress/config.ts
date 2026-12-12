@@ -15,6 +15,7 @@ export default defineConfig({
         { text: 'The cognitive exoskeleton', link: '/cairn/exoskeleton' },
         { text: 'Parasitic or symbiotic?', link: '/cairn/symbiosis' },
         { text: 'The inception prompt', link: '/cairn/inception' },
+        { text: 'Exposure & privacy', link: '/cairn/privacy' },
         { text: 'Glossary', link: '/cairn/glossary' }
       ]
     },
