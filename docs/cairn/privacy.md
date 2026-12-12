@@ -59,12 +59,23 @@ is a visitor in your repo, not the other way around.
 
 ## What this means in practice
 
-- **Start local.** A folder, plain files, a local agent: maximum
-  sovereignty, zero accounts, zero custody. This is a complete
-  exoskeleton — sync is optional seasoning, not a requirement.
+- **Be honest about today's baseline.** Right now, most people can't
+  run a capable model locally — the hardware and the model quality
+  both price most of us out. So the realistic exoskeleton today is a
+  *hybrid*: your memory, your files, your authority stay local and
+  owned; the reasoning happens on rented compute. That's not a
+  failure of the pattern — it's the current state of the art. The
+  design already assumes it: that's why memory lives in files you own
+  rather than in the conversation.
+- **You don't need the biggest model.** Exoskeleton work rewards
+  *reliable, speedy, gated* action more than raw intelligence —
+  reading files, following a constitution, asking before writing.
+  Fast, cheap hosted tiers often suffice, which lowers cost and
+  narrows what's worth sending to a provider in the first place.
+  Match the model to the task; don't rent a genius for filing.
 - **Add hosting when you need it.** Multi-device? Backup? Then pick a
-  host knowingly — private repo, understand what "private" means, and
-  remember the host is a custodian you're choosing.
+  git host knowingly — private repo, understand what "private" means,
+  and remember the host is a custodian you're choosing.
 - **Read the manifests.** Any pattern you adopt — here or elsewhere —
   should state what data it touches and what permissions it requests.
   On this site, that's not optional: promoted cairn patterns ship a
@@ -78,9 +89,8 @@ is a visitor in your repo, not the other way around.
 ## The honest summary
 
 Sovereignty isn't a product you buy — it's a set of choices about
-where each layer lives. The exoskeleton pattern doesn't require the
-cloud, and it doesn't forbid it. It requires that *the memory* — the
-part that makes the system yours — stays in files you own and can
-read. Everything else is negotiable, including the model: a hosted
-LLM can be an excellent guest in a house you own, as long as you
-never mistake the guest for the house.
+where each layer lives. Today the honest split is: keep the *memory*
+local and owned, expect the *mind* to be rented — and that's okay,
+because the pattern was designed for exactly that arrangement. It
+requires that the part making the system yours stays in files you
+own and can read; the model is a guest, never the house.
