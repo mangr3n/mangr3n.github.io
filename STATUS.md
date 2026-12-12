@@ -32,3 +32,12 @@ Newest entries first. Repo-scoped facts only.
   → Pages artifact from `docs/.vitepress/dist`. Branch renamed
   `master` → `main` locally; deploy triggers on push to `main`.
 - `npm run build` verified locally (v1.6.4, build complete).
+- Deployed to https://mangr3n.github.io/ — VitePress site live on
+  GitHub Pages. Required fixes along the way: `main` pushed to origin,
+  repo default branch changed `master` → `main` on GitHub, and `main`
+  added to the `github-pages` environment's deployment branch policy
+  (it previously allowed `master` only). First deploy attempt failed
+  on that policy; rerun succeeded.
+- Note: GitHub Actions annotations warn that checkout/setup-node/etc.
+  target Node.js 20 (deprecated on runners, force-run on 24). Warning
+  only — consider bumping action majors in a future pass.
