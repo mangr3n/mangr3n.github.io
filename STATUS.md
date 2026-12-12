@@ -9,6 +9,17 @@ Newest entries first. Repo-scoped facts only.
 
 ## Entries
 
+### 2026-12-12 (later still)
+
+- Cairn expanded from single page to a section: `docs/cairn/` now has
+  `index.md` (landing + in-section TOC), `exoskeleton.md`,
+  `symbiosis.md`, `inception.md` (annotated prompt + copyable block,
+  moved off the landing page), `glossary.md` (sanitized — steward
+  reference removed). Sidebar added for `/cairn/` in
+  `.vitepress/config.ts`. All pages verified live (200s).
+- Homepage gained a Projects table with Cairn as first entry; cairn
+  feature card also links to `/cairn/`.
+
 ### 2026-12-12 (later)
 
 - Cairn landing page added at `docs/cairn/index.md` — public-safe
