@@ -16,3 +16,9 @@ features:
   - title: CV
     details: Work history and resume, when it's ready.
 ---
+
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [Cairn](/cairn/) | A public commons for cognitive exoskeletons — patterns that worked, biographical postmortems, and a starter kit for building your own. |
