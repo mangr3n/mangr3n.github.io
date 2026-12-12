@@ -7,6 +7,10 @@ hero:
   tagline: Notes, writing, and projects.
 
 features:
+  - title: Cairn
+    details: A public commons for cognitive exoskeletons — patterns that worked, postmortems, and the first stone.
+    link: /cairn/
+    linkText: Visit the cairn
   - title: Posts
     details: Occasional writing and updates.
   - title: CV
