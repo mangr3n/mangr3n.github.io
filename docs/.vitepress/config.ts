@@ -17,6 +17,7 @@ export default defineConfig({
         { text: 'The inception prompt', link: '/cairn/inception' },
         { text: 'Exposure & privacy', link: '/cairn/privacy' },
         { text: 'What a repo is', link: '/cairn/repo' },
+        { text: 'Tools & environments', link: '/cairn/tools' },
         { text: 'Glossary', link: '/cairn/glossary' }
       ]
     },

@@ -40,6 +40,9 @@ for anyone to pick up and build their own.
 - [What a repo is](/cairn/repo) — folder vs. git repository: the
   tradeoffs in complexity and affordance, and the problems each can
   hand you.
+- [Tools & environments](/cairn/tools) — which agent runtimes can
+  carry the pattern, the compatibility checklist, and an honest
+  untested map.
 - [The glossary](/cairn/glossary) — every term on these pages,
   in plain language.
 
