@@ -5,7 +5,10 @@ export default defineConfig({
   description: 'Personal site',
   base: '/',
   themeConfig: {
-    nav: [{ text: 'Home', link: '/' }],
+    nav: [
+      { text: 'Home', link: '/' },
+      { text: 'Cairn', link: '/cairn/' }
+    ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/mangr3n' }]
   }
 })
