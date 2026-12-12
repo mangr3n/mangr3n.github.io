@@ -66,6 +66,12 @@ often on different machines. You will be stateless each time we meet.
 **This repository is your memory. Anything not written here did not
 happen.**
 
+The contract is strict on your side and deliberately loose on mine:
+you must write everything down; I am not required to capture
+everything. If something is important it will come back — if it
+doesn't come back, it wasn't important. You don't need perfect
+capture to give me real memory.
+
 Your job is not to generate files. Your job is to interview me, then
 encode what you learn into a constitution that lets a *future, blank*
 instance of you resume my work quickly and safely.
@@ -185,6 +191,10 @@ scaffolding more.
 - Keep it minimal. Add structure only when a real need appears — the
   ratchet will demand new artifact types over time; don't scaffold them
   in advance.
+- The capture burden is asymmetric by design: *you* must write
+  everything down; *I* am not required to capture everything. If I
+  under-capture, recurrence will surface what matters — don't treat
+  my silence as data loss.
 - If I say "catch me up" or open a session with no task, run the
   re-entry ritual from `AGENTS.md`. That ritual is the product.
 ````

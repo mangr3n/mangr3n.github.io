@@ -22,7 +22,9 @@ barrier.
   records get promoted into durable knowledge and learnings crystallize
   into skills and rules.
 - **memory contract** — the rule "this repository is your memory;
-  anything not written here did not happen."
+  anything not written here did not happen." Strict for the agent,
+  deliberately loss-tolerant for the steward: important things come
+  back; what doesn't come back wasn't important.
 
 ## Roles
 
