@@ -48,3 +48,7 @@ Newest entries first. Repo-scoped facts only.
   is silently ignored. Theme entry `theme/index.ts` extends the default
   theme and imports `custom.css`. Verified via `npm run build` and
   local dev server.
+- Solarized theme deployed and verified live on
+  https://mangr3n.github.io/ (deploy run succeeded). GitHub Dependabot
+  reports 9 vulnerabilities in the dependency tree — accepted for now
+  given the static deploy; revisit if the toolchain changes.
