@@ -9,6 +9,14 @@ Newest entries first. Repo-scoped facts only.
 
 ## Entries
 
+### 2026-12-12 (later)
+
+- Cairn landing page added at `docs/cairn/index.md` — public-safe
+  framing of the cairn (waypoint, stone soup, what belongs, human-gated
+  promotion, how to contribute). Nav entry "Cairn" added to
+  `.vitepress/config.ts`. Deploy verified live:
+  https://mangr3n.github.io/cairn/ returns 200.
+
 ### 2026-12-12
 
 - `AGENTS.md` added — site constitution covering layout, content
