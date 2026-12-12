@@ -41,3 +41,10 @@ Newest entries first. Repo-scoped facts only.
 - Note: GitHub Actions annotations warn that checkout/setup-node/etc.
   target Node.js 20 (deprecated on runners, force-run on 24). Warning
   only — consider bumping action majors in a future pass.
+- Solarized theme applied via `.vitepress/theme/custom.css` (CSS-var
+  overrides for both light and dark palettes). Important gotcha:
+  `.vitepress/` must live **inside `docs/`** (`docs/.vitepress/`) —
+  VitePress treats the `docs` arg as root, so a root-level `.vitepress/`
+  is silently ignored. Theme entry `theme/index.ts` extends the default
+  theme and imports `custom.css`. Verified via `npm run build` and
+  local dev server.
