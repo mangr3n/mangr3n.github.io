@@ -19,3 +19,16 @@ Newest entries first. Repo-scoped facts only.
   Hugo deploy workflow; scaffold VitePress with content under `docs/`;
   new Pages workflow building `dist/`; fix branch (`master` → `main`)
   so push-to-deploy triggers; verify https://mangr3n.github.io/.
+- Hugo site removed entirely — decided nothing was worth porting;
+  fresh VitePress scaffold per official tutorial instead of migrating.
+  Deleted `hugo.toml`, `archetypes/`, `content/`, `themes/` submodule,
+  committed `public/` output, `.gitmodules`, `.hugo_build.lock`, and
+  the Hugo deploy workflow.
+- VitePress 1.6.4 scaffolded: `docs/index.md` (home layout with hero),
+  `.vitepress/config.ts` (title, nav, GitHub social link), npm scripts
+  `dev`/`build`/`preview`. `.gitignore` covers `node_modules` and
+  `docs/.vitepress/{dist,cache}`.
+- Deploy workflow rewritten for VitePress: `npm ci` → `vitepress build`
+  → Pages artifact from `docs/.vitepress/dist`. Branch renamed
+  `master` → `main` locally; deploy triggers on push to `main`.
+- `npm run build` verified locally (v1.6.4, build complete).
