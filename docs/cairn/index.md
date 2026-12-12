@@ -5,6 +5,15 @@ description: A public commons for cognitive exoskeletons — what worked, what f
 
 # The Cairn
 
+<div align="center">
+<svg width="88" height="72" viewBox="0 0 88 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cairn mark — three stacked stones">
+  <rect x="14" y="52" width="60" height="15" rx="7.5" fill="currentColor" opacity="0.95"/>
+  <rect x="22" y="34" width="46" height="14" rx="7" fill="currentColor" opacity="0.7"/>
+  <rect x="31" y="17" width="30" height="13" rx="6.5" fill="currentColor" opacity="0.45"/>
+  <circle cx="70" cy="14" r="3" fill="currentColor" opacity="0.6"/>
+</svg>
+</div>
+
 A **cairn** is a pile of stones marking a path — a waypoint left by
 whoever passed before you, so the next traveler knows the way is
 walkable. This page is that waypoint for a particular kind of path:

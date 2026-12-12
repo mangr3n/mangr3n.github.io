@@ -5,6 +5,14 @@ description: What a cognitive exoskeleton is, why the name fits, and how a state
 
 # The cognitive exoskeleton
 
+<div align="center">
+<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exoskeleton mark — a figure inside a frame">
+  <circle cx="44" cy="34" r="10" fill="currentColor"/>
+  <path d="M26 70c0-13 8-21 18-21s18 8 18 21" fill="currentColor"/>
+  <path d="M16 16h14M16 16v14M72 16h-14M72 16v14M16 72h14M16 72v-14M72 72h-14M72 72v-14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+</svg>
+</div>
+
 A **cognitive exoskeleton** is a system that extends what a human mind
 can carry — not by making the mind bigger, but by moving some of its
 load outside the skull.
