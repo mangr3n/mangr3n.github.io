@@ -80,6 +80,10 @@ This isn't "folders bad, git good." It's a trade:
 
 Most exoskeletons end up on git not because it's required, but
 because *memory that accumulates* wants history — sessions stack,
-machines sync, and "what changed since last time" is the question the
-whole system exists to answer. The agent carries the complexity; the
-human carries the judgment about when the trade is worth it.
+machines sync, and the record compounds instead of overwriting
+itself. And history gives the agent something crucial: a vector for
+informing you. "What changed since last time," "what's stalled," "what
+needs a decision" — those aren't questions the system exists to
+answer, they're how the agent briefs the human and keeps the thread
+alive between sessions. The agent carries the complexity; the human
+carries the judgment about when the trade is worth it.
