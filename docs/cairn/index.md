@@ -16,6 +16,31 @@ The cairn is not a system. It is the *place* the system points
 toward: where the method, the patterns, and the lessons are deposited
 for anyone to pick up and build their own.
 
+## My journey
+
+I'm not a researcher and this isn't a product. It's a personal
+practice that grew past me.
+
+I built **HearthKeeper** — my own cognitive exoskeleton — because I
+kept losing the thread between sessions: what I was doing, why it
+mattered, what I decided last time. The fix turned out to be
+unfashionably simple: a stateless agent, a set of plain-text files,
+and the discipline to write things down. No framework, no platform,
+no subscription — just a repository that refuses to forget.
+
+That one practice now underwrites everything I do: client work,
+writing, a personal philosophy practice, even this website. The
+exoskeleton isn't the point, though. The point is that it worked —
+for me, under my conditions, with my attention and my temperament.
+Your life is different. Your exoskeleton will be too.
+
+That's why this cairn exists. I can't hand you my system — it's
+grown into the shape of my particular life, and copying it would
+import my constraints along with my solutions. But I can show you
+that it's possible, deposit the pieces that proved durable, and be
+honest about the ones that broke. You build your own. The cairn is
+just where we leave the markers.
+
 ## Stone soup
 
 The community model is **stone soup**. The seed provides the pot and
