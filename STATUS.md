@@ -82,3 +82,7 @@ Newest entries first. Repo-scoped facts only.
   Calculator is moving to `/manors/proposal-calculator/` (deployed from
   the carolyn-calc repo's deploy.sh); old flat URL will 404 until the
   new build lands.
+- 2026-12-15 — Deployed proposal calculator to
+  `/manors/proposal-calculator/` via carolyn-calc `deploy.sh`
+  (site commit 95f7813). Verified live: new URL returns 200,
+  old `/manors/pricing-calculator.html` returns 404.
