@@ -78,3 +78,7 @@ Newest entries first. Repo-scoped facts only.
   local build. AGENTS.md layout corrected to match reality.
 - Verified live: https://mangr3n.github.io/manors/pricing-calculator.html
   returns 200 (deploy run 49586374319 succeeded).
+- 2026-12-15 — Removed `docs/public/manors/pricing-calculator.html`.
+  Calculator is moving to `/manors/proposal-calculator/` (deployed from
+  the carolyn-calc repo's deploy.sh); old flat URL will 404 until the
+  new build lands.
