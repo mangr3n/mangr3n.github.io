@@ -76,3 +76,5 @@ Newest entries first. Repo-scoped facts only.
   (VitePress only copies publicDir from the source root `docs/`).
   Verified `docs/.vitepress/dist/manors/pricing-calculator.html` in
   local build. AGENTS.md layout corrected to match reality.
+- Verified live: https://mangr3n.github.io/manors/pricing-calculator.html
+  returns 200 (deploy run 49586374319 succeeded).
