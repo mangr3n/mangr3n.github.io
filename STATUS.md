@@ -71,3 +71,8 @@ Newest entries first. Repo-scoped facts only.
   https://mangr3n.github.io/ (deploy run succeeded). GitHub Dependabot
   reports 9 vulnerabilities in the dependency tree — accepted for now
   given the static deploy; revisit if the toolchain changes.
+
+- 2026-12-15 — Fixed calculator 404: moved `public/` to `docs/public/`
+  (VitePress only copies publicDir from the source root `docs/`).
+  Verified `docs/.vitepress/dist/manors/pricing-calculator.html` in
+  local build. AGENTS.md layout corrected to match reality.

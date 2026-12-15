@@ -12,22 +12,24 @@ repo. Read it before making changes.
 ## Layout
 
 ```
-docs/                  Markdown content — the site itself
+docs/                  Markdown content — the site itself (VitePress srcDir)
   index.md             Homepage
-  cv.md                Resume / CV page
-  posts/               Blog-style posts
-.vitepress/
-  config.ts            Site config: nav, sidebar, theme, search
-public/                Static assets copied verbatim into dist/
+  cairn/               Cairn pages
+  .vitepress/
+    config.ts          Site config: nav, sidebar, theme, search
+  public/              Static assets copied verbatim into dist/
 package.json           VitePress toolchain (npm)
 STATUS.md              Append-only operational log
 ```
 
 - All site content lives in `docs/` as Markdown with YAML frontmatter.
-- `.vitepress/config.ts` owns navigation, sidebar structure, theme
+- `docs/.vitepress/config.ts` owns navigation, sidebar structure, theme
   options (dark mode, search, social links), and site metadata.
-- `public/` is for assets that need no processing (images, fonts,
-  robots.txt). Everything else is Markdown or config.
+- `docs/public/` is for assets that need no processing (images, fonts,
+  robots.txt, standalone HTML pages). It must live inside `docs/` —
+  VitePress only copies `public/` from the source root; a repo-root
+  `public/` is silently ignored (this caused the 2026-12-14 calculator
+  404). Everything else is Markdown or config.
 
 ## Content conventions
 
